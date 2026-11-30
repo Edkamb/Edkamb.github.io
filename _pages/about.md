@@ -17,11 +17,18 @@ I am developing and maintaining the [SMOL](https://smolang.org/) language which 
 
 # Recent and Upcoming Events
 
-### Publication: IJCAI 2026
-Our demo paper titled "GEV: Statically Correct and Programmable Knowledge Graph Updates" has been accepted for publication at IJCAI.
-You find the preprint [here](/files/ijcai2025.pdf).
 
-### Keynote: onto:Nexus 2025
+### Award: Tobias John
+Tobias John, who I had the pleasure to co-supervise, has been awarded the [SWSA Distinguished Dissertation Award](https://swsa.semanticweb.org/awards/distinguished-dissertation-award/) 2026. Confgratulations!
+
+### Panel: D3A
+As part of the D3A 2026 conference of Danish Data Science, I will be discussing the adoption of semantic technologies at the panel on [knowledge graphs](https://d3aconference.dk/knowledge-graphs-connecting-theory-algorithms-and-applications/)
+
+### Keynote: "Consistency and Semantics for Digital Twins"
+I gave a keynote titled "Consistency and Semantics for Digital Twins" at the International Workshop on Model Centric Engineering 2026, organized at JAXA.
+You find the slides [here](/files/keynote_jaxa.pdf).
+
+### Keynote: "Software Quality for the Semantic Web"
 I gave a keynote titled "Software Quality for the Semantic Web" at [onto:Nexus](https://www.opencaesar.io/events/onto-Nexus-Workshop-2025). 
 You find the slides [here](/files/keynote.pdf).
 
