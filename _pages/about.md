@@ -19,10 +19,10 @@ I am developing and maintaining the [SMOL](https://smolang.org/) language which 
 
 
 ### Award: Tobias John
-Tobias John, who I had the pleasure to co-supervise, has been awarded the [SWSA Distinguished Dissertation Award](https://swsa.semanticweb.org/awards/distinguished-dissertation-award/) 2026. Confgratulations!
+Tobias John, who I had the pleasure to co-supervise, has been awarded the [SWSA Distinguished Dissertation Award](https://swsa.semanticweb.org/awards/distinguished-dissertation-award/) 2026. Congratulations!
 
 ### Panel: D3A
-As part of the D3A 2026 conference of Danish Data Science, I will be discussing the adoption of semantic technologies at the panel on [knowledge graphs](https://d3aconference.dk/knowledge-graphs-connecting-theory-algorithms-and-applications/)
+As part of the D3A 2026 conference of Danish Data Science, I will be discussing the adoption of semantic technologies at the panel on [knowledge graphs](https://d3aconference.dk/knowledge-graphs-connecting-theory-algorithms-and-applications/).
 
 ### Keynote: "Consistency and Semantics for Digital Twins"
 I gave a keynote titled "Consistency and Semantics for Digital Twins" at the International Workshop on Model Centric Engineering 2026, organized at JAXA.
